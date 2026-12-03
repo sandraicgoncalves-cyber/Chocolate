@@ -3,8 +3,7 @@
 
 *SQL mini project · Anastasiia · Ana · Sandra · Maisa*
 
-Presentation: The Best of the Best - Premium Chocolate for Corporate Gifts
-https://docs.google.com/presentation/d/14xngtWt9jEgZj7DG40bfxm61csQLDD5XD_bVfhwKCWk/edit?usp=sharing
+**Presentation:** [The Best of the Best - Premium Chocolate for Corporate Gifts](https://docs.google.com/presentation/d/14xngtWt9jEgZj7DG40bfxm61csQLDD5XD_bVfhwKCWk/edit?usp=sharing)
 
 ![65–75% cocoa is most often premium](images/cocoa_bands.png)
 
